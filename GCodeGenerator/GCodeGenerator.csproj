@@ -85,8 +85,8 @@
          этот предел можно только сменой MahApps, а он поддерживает лишь
          Windows и решается вместе с переходом к 2.x, где обещана
          кроссплатформенность. Подробности — в CONTRIBUTING.md. -->
-    <PackageReference Include="ControlzEx" Version="4.4.0" />
-    <PackageReference Include="MahApps.Metro" Version="2.4.11" />
+    <PackageReference Include="ControlzEx" Version="7.0.4" />
+    <PackageReference Include="MahApps.Metro" Version="3.0.0" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.142" />
     <!-- Пункт 1.3: MVVM-фреймворк (замена MugenMvvmToolkit). -->
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
