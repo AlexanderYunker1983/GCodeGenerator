@@ -16,20 +16,20 @@
       },
       "ControlzEx": {
         "type": "Direct",
-        "requested": "[4.4.0, )",
-        "resolved": "4.4.0",
-        "contentHash": "pZ5z4hYWwE4R13UMCVs6vII//nL7hz+Nwn4oJlnsZJRGqJNy6Z9KnJiTZfly6lKFu0pMc1aWBZpx+VqFTQKP1Q==",
+        "requested": "[7.0.4, )",
+        "resolved": "7.0.4",
+        "contentHash": "IDSQItUCLC8hhI6VXaAHA8WWKmlRBYC/f+fG2YKGUyIMYi477Enr6IROc48MikyONDrbjr4MtWT5Zhk+N+1dEg==",
         "dependencies": {
-          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.135"
         }
       },
       "MahApps.Metro": {
         "type": "Direct",
-        "requested": "[2.4.11, )",
-        "resolved": "2.4.11",
-        "contentHash": "pvk757N/ViZy+zlbB56AakryuZkts328M6pX2mMn/Z7r5ifkScDrS300zSBjLd+eGOPeHgUjH4f7cZbRiMyvQg==",
+        "requested": "[3.0.0, )",
+        "resolved": "3.0.0",
+        "contentHash": "3cpifTkO3JNUxmOMmvy3ds3psxpHcS4NyAdwGMNBTNzSRkUawDFetUZj4v++yAYYaYy8HGiw04LDNX7msxPr1A==",
         "dependencies": {
-          "ControlzEx": "[4.4.0, 6.0.0)"
+          "ControlzEx": "7.0.4"
         }
       },
       "Microsoft.Xaml.Behaviors.Wpf": {
